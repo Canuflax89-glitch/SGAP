@@ -1,0 +1,7 @@
+Options -Indexes
+
+<FilesMatch "\.(db|sqlite|sqlite3|sql)$">
+    Require all denied
+</FilesMatch>
+
+RedirectMatch 403 ^/sgap/(src|sql)/
